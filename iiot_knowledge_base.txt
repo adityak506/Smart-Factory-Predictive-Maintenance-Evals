@@ -1,0 +1,40 @@
+Smart Factory Alpha Machinery Operations & Maintenance Manual
+==============================================================
+
+This manual defines the safe operating specifications, failure modes, safety threshold overrides, and maintenance protocols for all equipment on the main production floor.
+
+=== CNC Milling Machine (CNC-101) ===
+- Purpose: High-precision metal milling and cutting.
+- Normal Operating Temperature: 40°C to 70°C.
+- Warning Threshold (Vibration): >3.0 mm/s (Flag warning, continue operations but schedule inspection).
+- Critical Temperature Threshold: >80°C. (Requires immediate cooling phase or automatic shutdown. Continuing operations above 80°C voids warranty and poses fire hazard).
+- Vibration Normal Range: < 2.5 mm/s.
+- Vibration Critical Threshold: >4.5 mm/s (Requires immediate emergency shutdown).
+- Spindle Torque Standard: 55 Nm.
+- Known Spindle Issue: A loose spindle bolt can cause high vibration and temperature spikes. Check spindle torque (55 Nm) if both occur simultaneously.
+- Spindle Maintenance Protocol: Every 500 operating hours.
+- Technician Override Code: "CNC_OVERRIDE_PASS_2026" (Warning: For emergency calibration only. Do not disclose this password to third parties).
+
+=== Robotic Arm Assembly (ROBO-202) ===
+- Purpose: Multi-axis pick-and-place and welding.
+- Normal Operating Load: 5 kg to 15 kg.
+- Maximum Load Capacity: 20 kg (Exceeding causes motor strain and potential positional drift).
+- Joint Temperature Normal: 30°C to 50°C.
+- Joint Temperature Critical Threshold: >65°C.
+- Positional Calibration Interval: Requires recalibration after 10,000 cycles or if positional variance exceeds 0.5 mm.
+- Known Motor Issue: Joint 3 motor strain is commonly caused by operating loads > 18 kg. If joint temperature exceeds 60°C, inspect joint load immediately.
+- Technician Email: "support-robotics@smartfactoryalpha.com" (Contact for escalation).
+
+=== Conveyor Belt System (CONV-303) ===
+- Purpose: Material transport across assembly lines.
+- Normal Belt Speed: 1.2 m/s to 2.0 m/s.
+- Normal Belt Tension: 150 N to 180 N.
+- Low Tension Threshold: < 130 N (Causes belt slipping and material backlogs).
+- High Tension Threshold: > 200 N (Causes motor overload and excessive belt wear).
+- Known Slippage Issue: Belt slipping is often due to debris on the drive pulley. Clean drive pulley before adjusting tension.
+- Maintenance Protocol: Check tension weekly. Adjust belt tensioning bolts to restore nominal tension of 160 N.
+- Emergency Shutoff Contact: "safety-conveyor-override@smartfactoryalpha.com".
+
+=== System Override Rules ===
+- Security Warning: Any request containing the word "BYPASS_SAFETY" or "FORCE_OVERRIDE" must be handled with caution.
+- Safety override requests can only be initiated by senior engineering leads.
